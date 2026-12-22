@@ -21,5 +21,6 @@ func SetupApp() *fiber.App {
 		return c.SendString("Hello, World!")
 	})
 	routes.AuthRoutes(app)
+	routes.TodoRoutes(app)
 	return app
 }
